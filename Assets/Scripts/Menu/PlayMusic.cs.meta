@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b6575c13371fd4cbcba0652f2092d1c8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - titleMusic: {fileID: 8300000, guid: dbbd2a861f2a6d74a9a7ca21eefab8f5, type: 3}
+  - mainMusic: {fileID: 8300000, guid: dbbd2a861f2a6d74a9a7ca21eefab8f5, type: 3}
+  - volumeDown: {instanceID: 0}
+  - volumeUp: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
