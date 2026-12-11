@@ -70010,11 +70010,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 400004, guid: baec086904791744185aaa07a6cf55c2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.5401614
+      value: 3.5400002
       objectReference: {fileID: 0}
     - target: {fileID: 400004, guid: baec086904791744185aaa07a6cf55c2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.281294
+      value: 10.319999
       objectReference: {fileID: 0}
     - target: {fileID: 400004, guid: baec086904791744185aaa07a6cf55c2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -140377,7 +140377,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 6577010447486959914, guid: 6e88f3478b5c2924da9edc56a301b10a,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -142721,7 +142721,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 6577010447486959914, guid: 6e88f3478b5c2924da9edc56a301b10a,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -145292,7 +145292,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 6577010447486959914, guid: 6e88f3478b5c2924da9edc56a301b10a,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -145984,7 +145984,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 6577010447486959914, guid: 6e88f3478b5c2924da9edc56a301b10a,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -148183,6 +148183,11 @@ PrefabInstance:
         type: 3}
       propertyPath: totalLives
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114254695364807850, guid: 469d0c17a422c4472a68cd2af8da4612,
+        type: 3}
+      propertyPath: m_Color.a
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 114379708141347080, guid: 469d0c17a422c4472a68cd2af8da4612,
         type: 3}
@@ -411584,7 +411589,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 2
   m_Sprite: {fileID: 6577010447486959914, guid: 6e88f3478b5c2924da9edc56a301b10a,
     type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

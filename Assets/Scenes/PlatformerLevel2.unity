@@ -451754,6 +451754,11 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 12800000, guid: c2ef2b1dd0090d749bc3d975ee35d623,
         type: 3}
+    - target: {fileID: 114254695364807850, guid: 469d0c17a422c4472a68cd2af8da4612,
+        type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 114379708141347080, guid: 469d0c17a422c4472a68cd2af8da4612,
         type: 3}
       propertyPath: m_FontData.m_Font
